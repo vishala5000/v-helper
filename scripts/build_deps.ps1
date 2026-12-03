@@ -34,6 +34,14 @@ if(-not $ok){
   if($LASTEXITCODE -ne 0){ throw "MuPDF source fetch failed" }
 }
 if(-not (Test-Path mupdf-1.24.9-source/platform/win32/mupdf.sln)){ throw "mupdf.sln not found" }
+# Force STATIC runtime (/MT) everywhere so the exe needs NO extra DLLs on clean Win7.
+Get-ChildItem mupdf-1.24.9-source -Recurse -File |
+  Where-Object { $_.Extension -in '.vcxproj','.props','.targets' } |
+  ForEach-Object {
+    $t = [IO.File]::ReadAllText($_.FullName)
+    $n = $t.Replace('MultiThreadedDebugDLL','MultiThreadedDebug').Replace('MultiThreadedDLL','MultiThreaded')
+    if($n -ne $t){ [IO.File]::WriteAllText($_.FullName, $n) }
+  }
 msbuild mupdf-1.24.9-source/platform/win32/mupdf.sln /t:mutool /p:Configuration=Release /p:Platform=Win32 /p:PlatformToolset=v143 /p:WindowsTargetPlatformVersion=10.0 /m /v:m /nologo
 if($LASTEXITCODE -ne 0){ throw "mutool build failed" }
 $exe = Get-ChildItem mupdf-1.24.9-source -Recurse -Filter mutool.exe | Where-Object { $_.FullName -match "Release" } | Select-Object -First 1
