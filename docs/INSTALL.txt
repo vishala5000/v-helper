@@ -1,0 +1,31 @@
+V Helper 1.0.0 - FREE, offline, no ads
+======================================
+Works on: Windows 7 SP1, 8, 8.1, 10, 11 - BOTH 32-bit and 64-bit.
+One universal 32-bit app. No .NET, no Visual C++ install needed (static runtime).
+
+WHAT IS IN THIS ZIP
+  VHelper-Setup-1.0.0.exe  -> Installable app (per-user, NO admin rights needed)
+  VHelper-Portable\        -> Same app, portable. Just run VHelper.exe (USB-friendly).
+
+INSTALL
+  1. Run VHelper-Setup-1.0.0.exe
+  2. If Windows SmartScreen says "Windows protected your PC":
+     click "More info" -> "Run anyway".
+     This appears for EVERY free app that is not code-signed with a paid
+     certificate. V Helper is open source - you can read/build the code yourself.
+  3. Done. Start menu + desktop shortcuts are created. Uninstall from
+     Settings > Apps, or Start Menu > V Helper > Uninstall.
+
+MOBILE -> PC TRANSFER
+  Open the "Mobile -> PC" tab, press Start server, scan the QR with your phone.
+  The FIRST time, Windows Firewall asks for permission: click "Allow access"
+  (Private networks). Phone and PC must be on the same Wi-Fi.
+  If your router blocks device-to-device traffic, create a hotspot on the phone,
+  connect the PC to it, and start the server again.
+
+NOTES (honest)
+  - PDF -> Word/Excel keeps the text, not the exact layout.
+  - "Lossless" mode never loses quality. If a size target cannot be met
+    losslessly, "Smart" mode keeps the best quality that fits and logs it.
+  - Everything is offline. Nothing is uploaded anywhere except files YOU send
+    from your own phone to your own PC over your own Wi-Fi.

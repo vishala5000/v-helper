@@ -1,0 +1,8 @@
+build/
+dist/
+package/
+third_party/
+src/mutool.exe
+mupdf-1.24.9-source/
+mupdf.tar.gz
+*.user

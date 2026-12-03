@@ -1,0 +1,13 @@
+V Helper 1.0.0 - PORTABLE
+=========================
+Run VHelper.exe. That is it. No installation, no admin rights.
+Works on Windows 7 SP1 / 8 / 8.1 / 10 / 11, 32-bit and 64-bit.
+
+- The PDF engine is embedded inside the exe and is extracted automatically to
+  %LOCALAPPDATA%\VHelper\bin on first PDF use (or TEMP if that is not writable).
+- Output goes to Documents\VHelper Output by default (changeable in the app).
+- Phone transfers land in Documents\VHelper Received.
+- SmartScreen may show "unknown publisher" the first time (normal for free,
+  unsigned apps): More info -> Run anyway.
+- Firewall: click Allow (Private networks) the first time you start the
+  Mobile -> PC server.

@@ -1,0 +1,16 @@
+V Helper uses these components:
+
+1. MuPDF 1.24.9 (PDF engine, embedded mutool.exe) - AGPL-3.0
+   Copyright Artifex Software Inc. https://mupdf.com
+   Source: see MUPDF-SOURCE.txt (unmodified).
+
+2. stb_image / stb_image_write / stb_image_resize2 - public domain (MIT-0)
+   Sean Barrett. https://github.com/nothings/stb
+
+3. Nayuki QR-Code-generator v1.8.0 (C++) - MIT License
+   Copyright Project Nayuki. https://www.nayuki.io/page/qr-code-generator-library
+
+4. puff.c (inflate) from zlib v1.3.1 contrib - zlib License
+   Copyright Mark Adler. https://github.com/madler/zlib
+
+5. NSIS installer - zlib License. https://nsis.sourceforge.io

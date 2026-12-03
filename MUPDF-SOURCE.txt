@@ -1,0 +1,9 @@
+MuPDF version: 1.24.9 (UNMODIFIED)
+Corresponding source (exact tarball used by the build):
+  https://mupdf.com/downloads/archive/mupdf-1.24.9-source.tar.gz
+Mirror:
+  https://github.com/ArtifexSoftware/mupdf/releases/download/1.24.9/mupdf-1.24.9-source.tar.gz
+Upstream repository: https://github.com/ArtifexSoftware/mupdf
+Build script: scripts/build_deps.ps1 in this repository
+(msbuild, Release, Win32, v143 toolset, static CRT).
+License: AGPL-3.0. V Helper as a whole is therefore AGPL-3.0.
